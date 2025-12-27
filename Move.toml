@@ -1,0 +1,15 @@
+[package]
+name = "FractionalNFTownershipplatform"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x017eaecfac6e257d6a5c1a8488d76e07248edae3aec456295e72c587c4be0e0d"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
